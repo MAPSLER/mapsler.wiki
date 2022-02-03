@@ -1,0 +1,1 @@
+[edge://settings/content/siteDetails?site=https%3A%2F%2Futka.store](utka.store)
